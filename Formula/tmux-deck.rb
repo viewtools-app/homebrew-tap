@@ -1,8 +1,8 @@
 class TmuxDeck < Formula
   desc "Native macOS dashboard for tmux sessions on this Mac and your ssh hosts"
   homepage "https://github.com/viewtools-app/tmux-deck"
-  url "https://github.com/viewtools-app/tmux-deck/archive/refs/tags/v1.0.0.tar.gz"
-  sha256 "2ff718f34f79d876b7c341350372eb34930157767143bd9a78d59706211de965"
+  url "https://github.com/viewtools-app/tmux-deck/archive/refs/tags/v1.1.0.tar.gz"
+  sha256 "a8860fd0f6e3bee68520192413b2def7b50396b3a9b68239581fe650b9214be8"
   license "Apache-2.0"
   head "https://github.com/viewtools-app/tmux-deck.git", branch: "main"
 
